@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TitleGraph Documentation
 
-## Getting Started
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+[![Website](https://img.shields.io/website?url=https%3A%2F%2Ftitlegraph.org)](https://titlegraph.org)
 
-First, run the development server:
+This repository contains the source code for [TitleGraph.org](https://titlegraph.org), the official documentation and manifesto for the TitleGraph Open Standard.
+
+## Tech Stack
+Built for absolute stability and performance:
+* **Framework:** Next.js (App Router)
+* **Styling:** Tailwind CSS (Dark Mode Native)
+* **Language:** TypeScript
+* **Hosting:** Vercel
+
+## Local Development
+To run the documentation site locally:
 
 ```bash
+# Install dependencies
+npm install
+
+# Run the development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [localhost:3000](http://localhost:3000) with your browser to view the site.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Contributing
+We welcome contributions to the documentation. If you spot a typo, an unclear explanation, or wish to add an implementation guide for a specific streaming architecture, please submit a Pull Request.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Please ensure any additions to the Lexicon schemas themselves are submitted to the [TitleGraph Standard Repository](https://github.com/titlegraph/standard) instead.
 
-## Learn More
+## License
+Copyright 2026 The TitleGraph Project.
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Licensed under the Apache License, Version 2.0. See the [LICENSE](./LICENSE) file for details.
