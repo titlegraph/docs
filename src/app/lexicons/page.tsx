@@ -10,12 +10,19 @@ export default function LexiconsPage() {
     {
       title: "Catalog Namespace",
       description: "Immutable metadata defining the creative assets.",
-      items: ["org.titlegraph.catalog.core", "org.titlegraph.catalog.movie", "org.titlegraph.catalog.series", "org.titlegraph.catalog.season", "org.titlegraph.catalog.episode"]
+      items: ["org.titlegraph.catalog.core", "org.titlegraph.catalog.credit", "org.titlegraph.catalog.movie", "org.titlegraph.catalog.series", 
+        "org.titlegraph.catalog.season", "org.titlegraph.catalog.episode"]
     },
     {
       title: "Delivery Namespace",
       description: "Commercial availability, geo-fencing, and live broadcast topologies.",
-      items: ["org.titlegraph.delivery.entitlement", "org.titlegraph.delivery.offer", "org.titlegraph.delivery.bundle", "org.titlegraph.delivery.channel", "org.titlegraph.delivery.broadcast"]
+      items: ["org.titlegraph.delivery.offer", "org.titlegraph.delivery.screening", "org.titlegraph.delivery.venue",
+        "org.titlegraph.delivery.channel", "org.titlegraph.delivery.broadcast"]
+    },
+    {
+      title: "Social Namespace",
+      description: "Representation, reviews, and other social relationships.",
+      items: ["org.titlegraph.social.representation", "org.titlegraph.social.review"]
     }
   ];
 
